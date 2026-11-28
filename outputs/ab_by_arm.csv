@@ -1,0 +1,4 @@
+arm,customers,visitors,buyers,visit_rate_pct,conversion_rate_pct,visit_to_buy_pct,revenue,revenue_per_customer
+No E-Mail,21306,2262,122,10.617,0.573,5.39,13908.33,0.6528
+Mens E-Mail,21307,3894,267,18.276,1.253,6.86,30311.69,1.4226
+Womens E-Mail,21387,3238,189,15.14,0.884,5.84,23038.11,1.0772

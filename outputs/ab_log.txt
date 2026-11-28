@@ -1,0 +1,60 @@
+               customers  visitors  buyers  visit_rate_pct  conversion_rate_pct  visit_to_buy_pct   revenue  revenue_per_customer
+arm                                                                                                                              
+No E-Mail          21306      2262     122          10.617                0.573              5.39  13908.33                0.6528
+Mens E-Mail        21307      3894     267          18.276                1.253              6.86  30311.69                1.4226
+Womens E-Mail      21387      3238     189          15.140                0.884              5.84  23038.11                1.0772 
+
+             arm  avg_months_since_last_buy  avg_past_spend  pct_bought_mens_before  pct_bought_womens_before  pct_new_customers
+0    Mens E-Mail                       5.77          242.84                    55.1                      55.1               50.2
+1      No E-Mail                       5.75          240.88                    55.3                      54.8               50.2
+2  Womens E-Mail                       5.77          242.54                    54.9                      55.0               50.3 
+
+SRM check: {'chi2': np.float64(0.203), 'p_value': np.float64(0.9037), 'verdict': 'OK (no evidence of uneven split)'} 
+
+       treatment      metric  treat_rate_pct  control_rate_pct  diff_pp    diff_ci95_pp  relative_lift_pct      z       p_value  significant_bonferroni
+0    Mens E-Mail       visit          18.276            10.617    7.659  [6.995, 8.323]               72.1  22.49  0.000000e+00                    True
+1    Mens E-Mail  conversion           1.253             0.573    0.681    [0.5, 0.861]              118.8   7.39  1.520000e-13                    True
+2  Womens E-Mail       visit          15.140            10.617    4.523  [3.889, 5.157]               42.6  13.95  0.000000e+00                    True
+3  Womens E-Mail  conversion           0.884             0.573    0.311   [0.15, 0.472]               54.3   3.78  1.570000e-04                    True 
+
+       treatment  rev_per_customer  control_rev_per_customer    diff         diff_ci95     t       p_value  extra_revenue_per_1000_emails
+0    Mens E-Mail            1.4226                    0.6528  0.7698  [0.4851, 1.0545]  5.30  1.160000e-07                          770.0
+1  Womens E-Mail            1.0772                    0.6528  0.4244   [0.169, 0.6799]  3.26  1.130000e-03                          424.0 
+
+Power: {
+  "n_per_arm": 21306,
+  "control_conversion_pct": 0.573,
+  "mde_conversion_abs_pp": 0.223,
+  "mde_conversion_relative_pct": 38.9,
+  "achieved_power_conversion": {
+    "Mens E-Mail": 1.0,
+    "Womens E-Mail": 0.967
+  },
+  "n_per_arm_needed_80pct_power": {
+    "10pct_lift": 285959,
+    "25pct_lift": 48877,
+    "50pct_lift": 13473
+  }
+} 
+
+             arm past_purchases  customers  buyers  conversion_rate_pct  visit_rate_pct
+0    Mens E-Mail           both       2181      53                2.430           31.50
+1      No E-Mail           both       2149      20                0.931           18.05
+2  Womens E-Mail           both       2118      31                1.464           25.17
+3    Mens E-Mail      mens only       9558     110                1.151           16.90
+4      No E-Mail      mens only       9638      53                0.550            9.98
+5  Womens E-Mail      mens only       9622      59                0.613           11.09
+6    Mens E-Mail    womens only       9568     104                1.087           16.64
+7      No E-Mail    womens only       9519      49                0.515            9.58
+8  Womens E-Mail    womens only       9647      99                1.026           16.98 
+
+                                            comparison  diff_pp     diff_ci95_pp     z   p_value
+0                Mens vs Womens e-mail (all customers)    0.369   [0.174, 0.564]  3.71  0.000205
+1      Mens E-Mail vs control | past buyers: mens only    0.601   [0.341, 0.861]  4.54  0.000006
+2    Womens E-Mail vs control | past buyers: mens only    0.063  [-0.152, 0.278]  0.58  0.564000
+3    Mens E-Mail vs control | past buyers: womens only    0.572    [0.32, 0.825]  4.43  0.000009
+4  Womens E-Mail vs control | past buyers: womens only    0.511   [0.264, 0.759]  4.04  0.000052
+5           Mens E-Mail vs control | past buyers: both    1.499   [0.736, 2.263]  3.83  0.000127
+6         Womens E-Mail vs control | past buyers: both    0.533   [-0.12, 1.186]  1.60  0.109000 
+
+Charts saved to C:\Users\HP\Downloads\job-hunt\data-product\ecommerce-funnel-ab-test\outputs\charts

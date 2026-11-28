@@ -1,0 +1,293 @@
+{
+  "arms": [
+    {
+      "arm": "No E-Mail",
+      "customers": 21306,
+      "visitors": 2262,
+      "buyers": 122,
+      "visit_rate_pct": 10.617,
+      "conversion_rate_pct": 0.573,
+      "visit_to_buy_pct": 5.39,
+      "revenue": 13908.33,
+      "revenue_per_customer": 0.6528
+    },
+    {
+      "arm": "Mens E-Mail",
+      "customers": 21307,
+      "visitors": 3894,
+      "buyers": 267,
+      "visit_rate_pct": 18.276,
+      "conversion_rate_pct": 1.253,
+      "visit_to_buy_pct": 6.86,
+      "revenue": 30311.69,
+      "revenue_per_customer": 1.4226
+    },
+    {
+      "arm": "Womens E-Mail",
+      "customers": 21387,
+      "visitors": 3238,
+      "buyers": 189,
+      "visit_rate_pct": 15.14,
+      "conversion_rate_pct": 0.884,
+      "visit_to_buy_pct": 5.84,
+      "revenue": 23038.11,
+      "revenue_per_customer": 1.0772
+    }
+  ],
+  "srm": {
+    "chi2": 0.203,
+    "p_value": 0.9037,
+    "verdict": "OK (no evidence of uneven split)"
+  },
+  "proportion_tests": [
+    {
+      "treatment": "Mens E-Mail",
+      "metric": "visit",
+      "treat_rate_pct": 18.276,
+      "control_rate_pct": 10.617,
+      "diff_pp": 7.659,
+      "diff_ci95_pp": [
+        6.995,
+        8.323
+      ],
+      "relative_lift_pct": 72.1,
+      "z": 22.49,
+      "p_value": 0.0,
+      "significant_bonferroni": true
+    },
+    {
+      "treatment": "Mens E-Mail",
+      "metric": "conversion",
+      "treat_rate_pct": 1.253,
+      "control_rate_pct": 0.573,
+      "diff_pp": 0.681,
+      "diff_ci95_pp": [
+        0.5,
+        0.861
+      ],
+      "relative_lift_pct": 118.8,
+      "z": 7.39,
+      "p_value": 1.52e-13,
+      "significant_bonferroni": true
+    },
+    {
+      "treatment": "Womens E-Mail",
+      "metric": "visit",
+      "treat_rate_pct": 15.14,
+      "control_rate_pct": 10.617,
+      "diff_pp": 4.523,
+      "diff_ci95_pp": [
+        3.889,
+        5.157
+      ],
+      "relative_lift_pct": 42.6,
+      "z": 13.95,
+      "p_value": 0.0,
+      "significant_bonferroni": true
+    },
+    {
+      "treatment": "Womens E-Mail",
+      "metric": "conversion",
+      "treat_rate_pct": 0.884,
+      "control_rate_pct": 0.573,
+      "diff_pp": 0.311,
+      "diff_ci95_pp": [
+        0.15,
+        0.472
+      ],
+      "relative_lift_pct": 54.3,
+      "z": 3.78,
+      "p_value": 0.000157,
+      "significant_bonferroni": true
+    }
+  ],
+  "revenue_tests": [
+    {
+      "treatment": "Mens E-Mail",
+      "rev_per_customer": 1.4226,
+      "control_rev_per_customer": 0.6528,
+      "diff": 0.7698,
+      "diff_ci95": [
+        0.4851,
+        1.0545
+      ],
+      "t": 5.3,
+      "p_value": 1.16e-07,
+      "extra_revenue_per_1000_emails": 770.0
+    },
+    {
+      "treatment": "Womens E-Mail",
+      "rev_per_customer": 1.0772,
+      "control_rev_per_customer": 0.6528,
+      "diff": 0.4244,
+      "diff_ci95": [
+        0.169,
+        0.6799
+      ],
+      "t": 3.26,
+      "p_value": 0.00113,
+      "extra_revenue_per_1000_emails": 424.0
+    }
+  ],
+  "power": {
+    "n_per_arm": 21306,
+    "control_conversion_pct": 0.573,
+    "mde_conversion_abs_pp": 0.223,
+    "mde_conversion_relative_pct": 38.9,
+    "achieved_power_conversion": {
+      "Mens E-Mail": 1.0,
+      "Womens E-Mail": 0.967
+    },
+    "n_per_arm_needed_80pct_power": {
+      "10pct_lift": 285959,
+      "25pct_lift": 48877,
+      "50pct_lift": 13473
+    }
+  },
+  "by_past_category": [
+    {
+      "arm": "Mens E-Mail",
+      "past_purchases": "both",
+      "customers": 2181,
+      "buyers": 53,
+      "conversion_rate_pct": 2.43,
+      "visit_rate_pct": 31.5
+    },
+    {
+      "arm": "No E-Mail",
+      "past_purchases": "both",
+      "customers": 2149,
+      "buyers": 20,
+      "conversion_rate_pct": 0.931,
+      "visit_rate_pct": 18.05
+    },
+    {
+      "arm": "Womens E-Mail",
+      "past_purchases": "both",
+      "customers": 2118,
+      "buyers": 31,
+      "conversion_rate_pct": 1.464,
+      "visit_rate_pct": 25.17
+    },
+    {
+      "arm": "Mens E-Mail",
+      "past_purchases": "mens only",
+      "customers": 9558,
+      "buyers": 110,
+      "conversion_rate_pct": 1.151,
+      "visit_rate_pct": 16.9
+    },
+    {
+      "arm": "No E-Mail",
+      "past_purchases": "mens only",
+      "customers": 9638,
+      "buyers": 53,
+      "conversion_rate_pct": 0.55,
+      "visit_rate_pct": 9.98
+    },
+    {
+      "arm": "Womens E-Mail",
+      "past_purchases": "mens only",
+      "customers": 9622,
+      "buyers": 59,
+      "conversion_rate_pct": 0.613,
+      "visit_rate_pct": 11.09
+    },
+    {
+      "arm": "Mens E-Mail",
+      "past_purchases": "womens only",
+      "customers": 9568,
+      "buyers": 104,
+      "conversion_rate_pct": 1.087,
+      "visit_rate_pct": 16.64
+    },
+    {
+      "arm": "No E-Mail",
+      "past_purchases": "womens only",
+      "customers": 9519,
+      "buyers": 49,
+      "conversion_rate_pct": 0.515,
+      "visit_rate_pct": 9.58
+    },
+    {
+      "arm": "Womens E-Mail",
+      "past_purchases": "womens only",
+      "customers": 9647,
+      "buyers": 99,
+      "conversion_rate_pct": 1.026,
+      "visit_rate_pct": 16.98
+    }
+  ],
+  "exploratory_tests": [
+    {
+      "comparison": "Mens vs Womens e-mail (all customers)",
+      "diff_pp": 0.369,
+      "diff_ci95_pp": [
+        0.174,
+        0.564
+      ],
+      "z": 3.71,
+      "p_value": 0.000205
+    },
+    {
+      "comparison": "Mens E-Mail vs control | past buyers: mens only",
+      "diff_pp": 0.601,
+      "diff_ci95_pp": [
+        0.341,
+        0.861
+      ],
+      "z": 4.54,
+      "p_value": 5.7e-06
+    },
+    {
+      "comparison": "Womens E-Mail vs control | past buyers: mens only",
+      "diff_pp": 0.063,
+      "diff_ci95_pp": [
+        -0.152,
+        0.278
+      ],
+      "z": 0.58,
+      "p_value": 0.564
+    },
+    {
+      "comparison": "Mens E-Mail vs control | past buyers: womens only",
+      "diff_pp": 0.572,
+      "diff_ci95_pp": [
+        0.32,
+        0.825
+      ],
+      "z": 4.43,
+      "p_value": 9.31e-06
+    },
+    {
+      "comparison": "Womens E-Mail vs control | past buyers: womens only",
+      "diff_pp": 0.511,
+      "diff_ci95_pp": [
+        0.264,
+        0.759
+      ],
+      "z": 4.04,
+      "p_value": 5.24e-05
+    },
+    {
+      "comparison": "Mens E-Mail vs control | past buyers: both",
+      "diff_pp": 1.499,
+      "diff_ci95_pp": [
+        0.736,
+        2.263
+      ],
+      "z": 3.83,
+      "p_value": 0.000127
+    },
+    {
+      "comparison": "Womens E-Mail vs control | past buyers: both",
+      "diff_pp": 0.533,
+      "diff_ci95_pp": [
+        -0.12,
+        1.186
+      ],
+      "z": 1.6,
+      "p_value": 0.109
+    }
+  ]
+}

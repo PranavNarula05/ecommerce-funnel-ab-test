@@ -1,0 +1,6 @@
+# virtual environment (recreate with: python -m venv .venv && pip install -r requirements.txt)
+.venv/
+__pycache__/
+# raw data and the SQLite DB are too big for GitHub (>100 MB); rebuild with src/00_download_data.py + src/01_build_db.py
+data/raw/
+data/*.db

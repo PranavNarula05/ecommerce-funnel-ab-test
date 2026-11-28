@@ -1,0 +1,5 @@
+treatment,metric,treat_rate_pct,control_rate_pct,diff_pp,diff_ci95_pp,relative_lift_pct,z,p_value,significant_bonferroni
+Mens E-Mail,visit,18.276,10.617,7.659,"[np.float64(6.995), np.float64(8.323)]",72.1,22.49,0.0,True
+Mens E-Mail,conversion,1.253,0.573,0.681,"[np.float64(0.5), np.float64(0.861)]",118.8,7.39,1.52e-13,True
+Womens E-Mail,visit,15.14,10.617,4.523,"[np.float64(3.889), np.float64(5.157)]",42.6,13.95,0.0,True
+Womens E-Mail,conversion,0.884,0.573,0.311,"[np.float64(0.15), np.float64(0.472)]",54.3,3.78,0.000157,True

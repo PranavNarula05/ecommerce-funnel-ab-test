@@ -1,0 +1,10 @@
+arm,past_purchases,customers,buyers,conversion_rate_pct,visit_rate_pct
+Mens E-Mail,both,2181,53,2.43,31.5
+No E-Mail,both,2149,20,0.931,18.05
+Womens E-Mail,both,2118,31,1.464,25.17
+Mens E-Mail,mens only,9558,110,1.151,16.9
+No E-Mail,mens only,9638,53,0.55,9.98
+Womens E-Mail,mens only,9622,59,0.613,11.09
+Mens E-Mail,womens only,9568,104,1.087,16.64
+No E-Mail,womens only,9519,49,0.515,9.58
+Womens E-Mail,womens only,9647,99,1.026,16.98
